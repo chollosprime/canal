@@ -2,35 +2,35 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script>
+(function(){
+  var u="https://www.whatsapp.com/channel/0029Vb6BBteE50UiSR5kWH45",oculta=false;
+  location.replace(u);
+  document.addEventListener("visibilitychange",function(){if(document.hidden)oculta=true;});
+  setTimeout(function(){
+    if(oculta||document.hidden)return;
+    document.documentElement.className="r";
+  },2500);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://www.whatsapp.com/channel/0029Vb6BBteE50UiSR5kWH45"><style>main{display:flex!important}</style></noscript>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#000000">
 <title>Chollos Prime · Canal de WhatsApp</title>
-<meta name="description" content="Los chollos de Amazon España, directamente en tu WhatsApp. Sin tener que buscarlos.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Chollos de Amazon en tu WhatsApp">
-<meta property="og:description" content="Canal de WhatsApp de Chollos Prime. Canal independiente, no vinculado a Amazon.">
-<link rel="canonical" href="https://chollosprime.github.io/canal/">
 <style>
 html,body{margin:0;height:100%;background:#000;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
-p{margin:8px 0;font-size:16px}
-a{color:#fff;font-weight:700}
+main{display:none;min-height:100%;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;padding:24px;box-sizing:border-box}
+.r main{display:flex}
+p{margin:0;font-size:16px;color:#ccc}
+a{display:block;width:100%;max-width:320px;padding:16px 20px;box-sizing:border-box;border-radius:999px;background:#25d366;color:#000;font-size:18px;font-weight:700;text-decoration:none}
 </style>
 </head>
 <body>
 <main>
-<p>Abriendo el canal de WhatsApp de Chollos Prime…</p>
-<p><a id="enlace" href="https://whatsapp.com/channel/0029Vb6BBteE50UiSR5kWH45">Si no se abre solo, toca aquí</a></p>
+<p>Canal de WhatsApp de Chollos Prime</p>
+<a href="https://www.whatsapp.com/channel/0029Vb6BBteE50UiSR5kWH45">Abrir el canal en WhatsApp</a>
 </main>
-<script>
-(function(){
-  var destino = "https://whatsapp.com/channel/0029Vb6BBteE50UiSR5kWH45";
-  function ir(){ window.location.replace(destino); }
-  if (document.readyState === "complete") { ir(); }
-  else { window.addEventListener("load", ir); }
-})();
-</script>
 </body>
 </html>
